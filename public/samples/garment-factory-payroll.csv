@@ -1,0 +1,561 @@
+Employee No,Employee Name,Department,Monthly Wage (PKR)
+E-3100,Muhammad Ali Iqbal,Finishing,37500
+E-3101,Rizwan Baloch,Stitching,37000
+E-3102,Akram Mirza,Stitching,37500
+E-3103,Waseem Khan,Cutting,41000
+E-3104,Saleem Memon,Quality Assurance,46500
+E-3105,Rashid Hussain,Admin & HR,76000
+E-3106,Asma Kausar,Stitching,37500
+E-3107,Mehwish Kausar,Stitching,34500
+E-3108,Usman Qureshi,Stitching,35500
+E-3109,Imran Baloch,Warehouse,37500
+E-3110,Zeeshan Chaudhry,Line Supervision,69500
+E-3111,Rizwan Bhatti,Finishing,39500
+E-3112,Shahid Abbasi,Cutting,42500
+E-3113,Anum Yousafzai,Stitching,35500
+E-3114,Yasir Ahmed,Stitching,38000
+E-3115,Razia Afridi,Quality Assurance,45500
+E-3116,Adnan Yousafzai,Management,232500
+E-3117,Sana Butt,Stitching,37000
+E-3118,Imran Iqbal,Stitching,37500
+E-3119,Nadia Raza,Stitching,37000
+E-3120,Khalid Hussain,Management,229500
+E-3121,Iqbal Soomro,Stitching,36000
+E-3122,Abdullah Butt,Line Supervision,73000
+E-3123,Danish Iqbal,Cutting,41000
+E-3124,Abdul Rehman Awan,Finishing,38000
+E-3125,Maryam Akhtar,Finishing,37500
+E-3126,Yasir Butt,Cutting,40500
+E-3127,Parveen Chaudhry,Stitching,37500
+E-3128,Fatima Awan,Stitching,35500
+E-3129,Farzana Afridi,Stitching,35500
+E-3130,Asma Khattak,Stitching,35500
+E-3131,Ghazala Khan,Stitching,36000
+E-3132,Kashif Jatoi,Quality Assurance,53000
+E-3133,Fatima Khattak,Stitching,35000
+E-3134,Ahmed Afridi,Cutting,41000
+E-3135,Maryam Ahmed,Stitching,37500
+E-3136,Kashif Javed,Admin & HR,69500
+E-3137,Riaz Cheema,Cutting,41000
+E-3138,Kashif Siddiqui,Stitching,38500
+E-3139,Aslam Sheikh,Stitching,38000
+E-3140,Hassan Soomro,Cutting,44500
+E-3141,Rizwan Butt,Admin & HR,68000
+E-3142,Junaid Iqbal,Warehouse,38000
+E-3143,Fouzia Iqbal,Finishing,35500
+E-3144,Khadija Begum,Finishing,39000
+E-3145,Fatima Bibi,Finishing,38000
+E-3146,Kamran Hussain,Stitching,37500
+E-3147,Usman Awan,Stitching,37500
+E-3148,Adnan Awan,Stitching,34500
+E-3149,Alishba Niazi,Stitching,36500
+E-3150,Khalid Gondal,Cutting,45000
+E-3151,Sadia Bhatti,Stitching,36000
+E-3152,Waqas Iqbal,Cutting,42000
+E-3153,Zubair Akhtar,Admin & HR,73500
+E-3154,Umar Niazi,Finishing,39000
+E-3155,Shoaib Yousafzai,Cutting,43500
+E-3156,Ahmed Gondal,Quality Assurance,47000
+E-3157,Javeria Gondal,Finishing,35500
+E-3158,Afshan Raza,Stitching,36000
+E-3159,Robina Arain,Stitching,34500
+E-3160,Imran Rajput,Stitching,36000
+E-3161,Javed Chaudhry,Stitching,36500
+E-3162,Anum Kausar,Stitching,35000
+E-3163,Laiba Jatoi,Finishing,37500
+E-3164,Razia Begum,Stitching,35500
+E-3165,Ghazala Rajput,Stitching,38000
+E-3166,Aslam Arain,Warehouse,37500
+E-3167,Nimra Iqbal,Stitching,34500
+E-3168,Maryam Bibi,Stitching,36500
+E-3169,Riaz Javed,Management,277000
+E-3170,Sumaira Niazi,Finishing,38500
+E-3171,Bilal Siddiqui,Stitching,39000
+E-3172,Adnan Raza,Line Supervision,72500
+E-3173,Rabia Javed,Cutting,40000
+E-3174,Usman Mirza,Management,268000
+E-3175,Aslam Niazi,Stitching,36500
+E-3176,Javeria Cheema,Stitching,34500
+E-3177,Sana Cheema,Finishing,38000
+E-3178,Saima Afridi,Stitching,36000
+E-3179,Hassan Soomro,Finishing,39500
+E-3180,Naila Sheikh,Stitching,36500
+E-3181,Sana Rajput,Finishing,37500
+E-3182,Bilal Raza,Cutting,44500
+E-3183,Iqbal Awan,Stitching,37000
+E-3184,Iqra Kausar,Admin & HR,70500
+E-3185,Muhammad Usman Soomro,Cutting,43000
+E-3186,Ayesha Soomro,Stitching,36000
+E-3187,Abdul Rehman Jatoi,Finishing,40000
+E-3188,Sumaira Hussain,Stitching,35500
+E-3189,Usman Akhtar,Admin & HR,71000
+E-3190,Zubair Javed,Stitching,36000
+E-3191,Adnan Abbasi,Warehouse,37000
+E-3192,Usman Iqbal,Quality Assurance,54500
+E-3193,Naveed Awan,Cutting,42500
+E-3194,Waseem Mirza,Cutting,41000
+E-3195,Muhammad Ali Soomro,Stitching,39000
+E-3196,Asma Kausar,Quality Assurance,51500
+E-3197,Hafsa Baloch,Stitching,35000
+E-3198,Fouzia Akhtar,Stitching,36000
+E-3199,Umar Gondal,Line Supervision,73000
+E-3200,Umar Qureshi,Stitching,38000
+E-3201,Asma Chaudhry,Stitching,37000
+E-3202,Ghazala Awan,Stitching,36000
+E-3203,Mariam Shah,Stitching,36000
+E-3204,Zeeshan Mirza,Warehouse,38500
+E-3205,Huma Khan,Finishing,37000
+E-3206,Kashif Jatoi,Warehouse,39000
+E-3207,Umar Niazi,Cutting,39500
+E-3208,Ahmed Ahmed,Quality Assurance,53500
+E-3209,Aslam Iqbal,Cutting,40000
+E-3210,Riaz Raza,Cutting,43500
+E-3211,Farzana Memon,Stitching,37000
+E-3212,Haroon Bhatti,Finishing,37000
+E-3213,Maryam Javed,Stitching,35500
+E-3214,Aslam Abbasi,Stitching,36500
+E-3215,Zeeshan Abbasi,Warehouse,39000
+E-3216,Khadija Chaudhry,Stitching,36500
+E-3217,Tariq Jatoi,Cutting,42500
+E-3218,Bilal Raza,Stitching,39500
+E-3219,Saleem Niazi,Cutting,41500
+E-3220,Riaz Butt,Stitching,35500
+E-3221,Zubair Afridi,Stitching,35000
+E-3222,Kamran Soomro,Finishing,37000
+E-3223,Tariq Akhtar,Line Supervision,74500
+E-3224,Umar Malik,Cutting,40500
+E-3225,Kamran Baloch,Management,277000
+E-3226,Abdullah Chaudhry,Admin & HR,62500
+E-3227,Umar Cheema,Admin & HR,63000
+E-3228,Hamza Abbasi,Quality Assurance,48000
+E-3229,Saleem Gondal,Line Supervision,70000
+E-3230,Usman Qureshi,Admin & HR,68500
+E-3231,Huma Iqbal,Stitching,37000
+E-3232,Zeeshan Qureshi,Stitching,37000
+E-3233,Shahid Afridi,Admin & HR,69000
+E-3234,Danish Gondal,Stitching,36000
+E-3235,Ayesha Arain,Finishing,38500
+E-3236,Javed Iqbal,Management,233000
+E-3237,Tahira Akhtar,Stitching,36000
+E-3238,Iqbal Gondal,Finishing,39000
+E-3239,Hafsa Kausar,Stitching,35500
+E-3240,Alishba Mirza,Stitching,35500
+E-3241,Amna Ahmed,Stitching,36500
+E-3242,Mushtaq Hussain,Cutting,41000
+E-3243,Nasreen Rajput,Finishing,38000
+E-3244,Zubair Hussain,Cutting,43500
+E-3245,Imran Malik,Management,270000
+E-3246,Waqas Qureshi,Stitching,37500
+E-3247,Kiran Afridi,Stitching,36000
+E-3248,Sumaira Raza,Stitching,34500
+E-3249,Shagufta Kausar,Stitching,38000
+E-3250,Ghulam Rasool Akhtar,Admin & HR,69500
+E-3251,Kashif Arain,Warehouse,37000
+E-3252,Rashid Niazi,Admin & HR,71500
+E-3253,Mariam Iqbal,Stitching,37500
+E-3254,Rizwan Memon,Warehouse,38500
+E-3255,Anum Arain,Stitching,35500
+E-3256,Faisal Hussain,Cutting,40500
+E-3257,Danish Memon,Warehouse,37000
+E-3258,Usman Rajput,Stitching,37000
+E-3259,Abdullah Siddiqui,Finishing,37500
+E-3260,Sidra Niazi,Quality Assurance,50000
+E-3261,Huma Niazi,Stitching,35500
+E-3262,Fatima Afridi,Finishing,38500
+E-3263,Javeria Shah,Stitching,34500
+E-3264,Rukhsana Shah,Finishing,37500
+E-3265,Fouzia Gondal,Finishing,36000
+E-3266,Muhammad Usman Chaudhry,Finishing,37500
+E-3267,Faisal Arain,Quality Assurance,49500
+E-3268,Saba Parveen,Stitching,36500
+E-3269,Naveed Mirza,Admin & HR,72500
+E-3270,Qasim Afridi,Stitching,37000
+E-3271,Samina Niazi,Stitching,34500
+E-3272,Shagufta Chaudhry,Finishing,37500
+E-3273,Laiba Parveen,Stitching,35500
+E-3274,Asif Akhtar,Cutting,41500
+E-3275,Naila Niazi,Stitching,35500
+E-3276,Maryam Kausar,Stitching,34000
+E-3277,Tahira Raza,Stitching,35500
+E-3278,Hassan Iqbal,Line Supervision,72000
+E-3279,Maryam Bibi,Stitching,37500
+E-3280,Tariq Ahmed,Quality Assurance,52500
+E-3281,Ahmed Arain,Cutting,43000
+E-3282,Zahida Khan,Cutting,40500
+E-3283,Arshad Hussain,Warehouse,37500
+E-3284,Abdul Rehman Javed,Management,253000
+E-3285,Irfan Cheema,Finishing,37000
+E-3286,Sumaira Chaudhry,Stitching,36500
+E-3287,Amna Memon,Finishing,35500
+E-3288,Fouzia Rajput,Stitching,37500
+E-3289,Fatima Begum,Admin & HR,69000
+E-3290,Waseem Gondal,Stitching,38500
+E-3291,Laiba Kausar,Stitching,35000
+E-3292,Sana Hussain,Stitching,36500
+E-3293,Noreen Butt,Stitching,36000
+E-3294,Noor Ahmed,Stitching,37000
+E-3295,Nadia Bibi,Quality Assurance,46000
+E-3296,Razia Kausar,Stitching,34500
+E-3297,Alishba Yousafzai,Finishing,39000
+E-3298,Mariam Abbasi,Stitching,36500
+E-3299,Usman Arain,Cutting,42500
+E-3300,Umar Shah,Cutting,41000
+E-3301,Fouzia Shah,Stitching,36500
+E-3302,Fatima Soomro,Stitching,37000
+E-3303,Razia Hussain,Stitching,36500
+E-3304,Akram Hussain,Cutting,42000
+E-3305,Ahmed Baloch,Stitching,36500
+E-3306,Abdullah Afridi,Cutting,42500
+E-3307,Imran Yousafzai,Stitching,36000
+E-3308,Ayesha Parveen,Stitching,35000
+E-3309,Haroon Rajput,Warehouse,39000
+E-3310,Aqsa Iqbal,Finishing,37500
+E-3311,Noreen Butt,Finishing,35000
+E-3312,Alishba Sheikh,Stitching,35000
+E-3313,Babar Rajput,Line Supervision,77500
+E-3314,Kamran Niazi,Management,296500
+E-3315,Tayyaba Begum,Stitching,36500
+E-3316,Zubair Mirza,Warehouse,37000
+E-3317,Rizwan Shah,Finishing,36500
+E-3318,Shazia Sheikh,Stitching,35000
+E-3319,Fouzia Kausar,Stitching,35000
+E-3320,Noor Arain,Finishing,35500
+E-3321,Anum Baloch,Stitching,37000
+E-3322,Abdul Rehman Niazi,Stitching,37500
+E-3323,Maryam Soomro,Finishing,38000
+E-3324,Akram Cheema,Quality Assurance,47000
+E-3325,Javeria Shah,Cutting,43000
+E-3326,Tayyaba Memon,Finishing,37500
+E-3327,Shazia Baloch,Finishing,36500
+E-3328,Yasir Hussain,Quality Assurance,51000
+E-3329,Asif Javed,Quality Assurance,47500
+E-3330,Bilal Abbasi,Warehouse,38000
+E-3331,Kiran Baloch,Finishing,38500
+E-3332,Khalid Akhtar,Stitching,38500
+E-3333,Saima Butt,Stitching,37000
+E-3334,Mushtaq Ahmed,Warehouse,38500
+E-3335,Haroon Malik,Cutting,42000
+E-3336,Ghulam Rasool Awan,Quality Assurance,51000
+E-3337,Naveed Mirza,Stitching,36500
+E-3338,Adnan Butt,Line Supervision,72000
+E-3339,Kamran Khattak,Warehouse,39000
+E-3340,Junaid Memon,Line Supervision,70500
+E-3341,Saba Bhatti,Stitching,36500
+E-3342,Nasim Javed,Cutting,41500
+E-3343,Maryam Iqbal,Stitching,35000
+E-3344,Mariam Arain,Stitching,35000
+E-3345,Hamza Siddiqui,Finishing,38000
+E-3346,Maryam Akhtar,Finishing,37500
+E-3347,Riaz Hussain,Warehouse,41000
+E-3348,Noreen Memon,Stitching,35000
+E-3349,Haroon Rajput,Line Supervision,71000
+E-3350,Mahnoor Jatoi,Cutting,41000
+E-3351,Abdullah Niazi,Cutting,41500
+E-3352,Tariq Mirza,Stitching,36500
+E-3353,Sidra Butt,Quality Assurance,48500
+E-3354,Shamim Abbasi,Quality Assurance,47000
+E-3355,Iqra Sheikh,Finishing,37500
+E-3356,Shazia Ahmed,Stitching,37000
+E-3357,Shoaib Jatoi,Cutting,42000
+E-3358,Hira Jatoi,Finishing,35500
+E-3359,Huma Gondal,Stitching,36500
+E-3360,Shahid Iqbal,Stitching,38000
+E-3361,Areeba Afridi,Finishing,38000
+E-3362,Adnan Niazi,Quality Assurance,54000
+E-3363,Imran Cheema,Warehouse,38500
+E-3364,Zeeshan Cheema,Finishing,36500
+E-3365,Mahnoor Abbasi,Stitching,37500
+E-3366,Rashid Siddiqui,Cutting,40000
+E-3367,Farhan Shah,Line Supervision,74500
+E-3368,Hassan Qureshi,Stitching,35500
+E-3369,Shoaib Butt,Warehouse,38500
+E-3370,Junaid Khattak,Line Supervision,72000
+E-3371,Haroon Khattak,Cutting,44500
+E-3372,Sidra Siddiqui,Stitching,37000
+E-3373,Riaz Ahmed,Cutting,43500
+E-3374,Nadeem Sheikh,Finishing,39000
+E-3375,Shahid Bhatti,Stitching,35500
+E-3376,Saima Ahmed,Finishing,37000
+E-3377,Kashif Hussain,Quality Assurance,50500
+E-3378,Babar Qureshi,Warehouse,38000
+E-3379,Shamim Jatoi,Stitching,35500
+E-3380,Zubair Iqbal,Quality Assurance,52000
+E-3381,Hassan Abbasi,Finishing,38000
+E-3382,Khalid Hussain,Cutting,43500
+E-3383,Laiba Arain,Quality Assurance,51000
+E-3384,Nasreen Yousafzai,Stitching,36500
+E-3385,Nazia Awan,Stitching,35500
+E-3386,Saba Jatoi,Stitching,37500
+E-3387,Abdullah Raza,Warehouse,38000
+E-3388,Shagufta Malik,Admin & HR,77500
+E-3389,Ghulam Rasool Raza,Quality Assurance,51000
+E-3390,Shabana Kausar,Stitching,37500
+E-3391,Sidra Begum,Stitching,36500
+E-3392,Waseem Akhtar,Stitching,36500
+E-3393,Ayesha Hussain,Finishing,37000
+E-3394,Naveed Awan,Admin & HR,73500
+E-3395,Arshad Niazi,Cutting,42000
+E-3396,Shoaib Akhtar,Cutting,39500
+E-3397,Sadia Memon,Finishing,36500
+E-3398,Babar Khattak,Warehouse,37500
+E-3399,Mahnoor Begum,Stitching,35500
+E-3400,Tariq Qureshi,Cutting,41000
+E-3401,Qasim Siddiqui,Quality Assurance,53500
+E-3402,Iqra Khattak,Stitching,37000
+E-3403,Uzma Jatoi,Stitching,35000
+E-3404,Zafar Gondal,Finishing,36500
+E-3405,Ghulam Rasool Niazi,Stitching,38000
+E-3406,Javed Abbasi,Warehouse,38500
+E-3407,Riaz Arain,Cutting,44000
+E-3408,Hira Arain,Quality Assurance,47000
+E-3409,Riffat Mirza,Stitching,36000
+E-3410,Saleem Arain,Stitching,36000
+E-3411,Tahira Memon,Stitching,36000
+E-3412,Qasim Gondal,Finishing,37500
+E-3413,Muhammad Ali Awan,Quality Assurance,53000
+E-3414,Samina Shah,Stitching,36000
+E-3415,Irfan Malik,Management,285500
+E-3416,Arshad Javed,Line Supervision,76000
+E-3417,Kamran Siddiqui,Cutting,41500
+E-3418,Rizwan Arain,Finishing,36500
+E-3419,Iqbal Akhtar,Stitching,36500
+E-3420,Junaid Arain,Warehouse,39000
+E-3421,Abdullah Yousafzai,Finishing,36500
+E-3422,Tanveer Ahmed,Stitching,36500
+E-3423,Shahid Baloch,Warehouse,38500
+E-3424,Faisal Raza,Stitching,35000
+E-3425,Muhammad Usman Ahmed,Finishing,38500
+E-3426,Babar Cheema,Stitching,37000
+E-3427,Asif Afridi,Line Supervision,72000
+E-3428,Usman Qureshi,Finishing,37000
+E-3429,Laiba Rajput,Stitching,37000
+E-3430,Javed Abbasi,Warehouse,37500
+E-3431,Zubair Qureshi,Cutting,40000
+E-3432,Imran Qureshi,Warehouse,39000
+E-3433,Saima Baloch,Stitching,35500
+E-3434,Usman Hussain,Line Supervision,71000
+E-3435,Iqbal Arain,Stitching,36000
+E-3436,Shabana Sheikh,Stitching,35000
+E-3437,Rukhsana Javed,Stitching,35000
+E-3438,Shaheen Hussain,Stitching,35000
+E-3439,Abdullah Butt,Finishing,36500
+E-3440,Tayyaba Javed,Stitching,36500
+E-3441,Razia Cheema,Stitching,37500
+E-3442,Khalid Yousafzai,Stitching,37000
+E-3443,Irfan Baloch,Admin & HR,76500
+E-3444,Hamza Gondal,Quality Assurance,48500
+E-3445,Babar Siddiqui,Stitching,36500
+E-3446,Mushtaq Javed,Stitching,38500
+E-3447,Mariam Rajput,Finishing,38000
+E-3448,Asma Malik,Stitching,37000
+E-3449,Nimra Iqbal,Stitching,35000
+E-3450,Rashid Javed,Stitching,36500
+E-3451,Zubair Malik,Stitching,36000
+E-3452,Nazia Javed,Stitching,36500
+E-3453,Haroon Khan,Line Supervision,66500
+E-3454,Razia Soomro,Quality Assurance,50000
+E-3455,Shagufta Parveen,Stitching,36500
+E-3456,Naila Malik,Stitching,36000
+E-3457,Tariq Soomro,Quality Assurance,48000
+E-3458,Irfan Malik,Finishing,38500
+E-3459,Areeba Khan,Stitching,37000
+E-3460,Hafsa Qureshi,Admin & HR,72000
+E-3461,Riaz Soomro,Finishing,41000
+E-3462,Khalid Khattak,Line Supervision,63500
+E-3463,Mahnoor Soomro,Cutting,41500
+E-3464,Noor Awan,Stitching,36500
+E-3465,Anum Jatoi,Stitching,36000
+E-3466,Aqsa Jatoi,Stitching,36000
+E-3467,Muhammad Ali Arain,Cutting,41500
+E-3468,Tahira Sheikh,Stitching,36000
+E-3469,Bushra Khattak,Stitching,38500
+E-3470,Ahmed Gondal,Stitching,39000
+E-3471,Haroon Jatoi,Cutting,42000
+E-3472,Usman Niazi,Management,286500
+E-3473,Rashid Ahmed,Quality Assurance,50500
+E-3474,Muhammad Usman Cheema,Finishing,37000
+E-3475,Nasreen Hussain,Stitching,35000
+E-3476,Hira Bibi,Stitching,37500
+E-3477,Naila Sheikh,Stitching,34500
+E-3478,Mariam Begum,Stitching,36000
+E-3479,Samina Memon,Finishing,37500
+E-3480,Bilal Afridi,Cutting,44000
+E-3481,Junaid Soomro,Stitching,37000
+E-3482,Aqsa Kausar,Admin & HR,70500
+E-3483,Nasim Iqbal,Line Supervision,71000
+E-3484,Arshad Baloch,Finishing,37000
+E-3485,Nadeem Sheikh,Warehouse,37500
+E-3486,Rashid Hussain,Stitching,36500
+E-3487,Zeeshan Memon,Warehouse,39500
+E-3488,Huma Bhatti,Stitching,36000
+E-3489,Abdullah Rajput,Admin & HR,72500
+E-3490,Zeeshan Afridi,Admin & HR,78500
+E-3491,Usman Shah,Finishing,38000
+E-3492,Arshad Chaudhry,Finishing,38500
+E-3493,Nimra Hussain,Stitching,36000
+E-3494,Rashid Javed,Admin & HR,72000
+E-3495,Aqsa Arain,Stitching,36000
+E-3496,Shamim Sheikh,Quality Assurance,50000
+E-3497,Mehwish Rajput,Stitching,36000
+E-3498,Tanveer Raza,Stitching,37000
+E-3499,Umar Baloch,Admin & HR,66500
+E-3500,Faisal Awan,Management,222500
+E-3501,Sajid Mirza,Stitching,36000
+E-3502,Farhan Javed,Cutting,40500
+E-3503,Laiba Afridi,Stitching,36500
+E-3504,Zeeshan Iqbal,Warehouse,39500
+E-3505,Sajid Jatoi,Stitching,38500
+E-3506,Sajid Niazi,Finishing,36000
+E-3507,Hafsa Butt,Stitching,35500
+E-3508,Akram Mirza,Warehouse,38000
+E-3509,Huma Arain,Stitching,35500
+E-3510,Shahid Yousafzai,Cutting,41000
+E-3511,Ghazala Hussain,Finishing,36000
+E-3512,Mushtaq Niazi,Line Supervision,75500
+E-3513,Qasim Ahmed,Management,236500
+E-3514,Nazia Abbasi,Finishing,38000
+E-3515,Rukhsana Shah,Finishing,36500
+E-3516,Javed Baloch,Cutting,42000
+E-3517,Rizwan Arain,Admin & HR,74000
+E-3518,Mahnoor Raza,Stitching,35500
+E-3519,Sajid Javed,Stitching,36500
+E-3520,Waseem Mirza,Cutting,43500
+E-3521,Abdullah Khattak,Quality Assurance,47000
+E-3522,Shabana Baloch,Stitching,35000
+E-3523,Bushra Malik,Stitching,34000
+E-3524,Arshad Arain,Cutting,41000
+E-3525,Hafsa Sheikh,Stitching,36000
+E-3526,Parveen Siddiqui,Stitching,35500
+E-3527,Mushtaq Raza,Quality Assurance,52000
+E-3528,Iqbal Siddiqui,Cutting,38500
+E-3529,Shoaib Chaudhry,Finishing,36500
+E-3530,Samina Arain,Stitching,35500
+E-3531,Ghulam Rasool Awan,Admin & HR,81000
+E-3532,Babar Akhtar,Cutting,43000
+E-3533,Farzana Qureshi,Stitching,35000
+E-3534,Ahmed Sheikh,Warehouse,39000
+E-3535,Khadija Sheikh,Stitching,36000
+E-3536,Hassan Hussain,Finishing,39000
+E-3537,Javeria Iqbal,Finishing,37500
+E-3538,Saleem Qureshi,Quality Assurance,47500
+E-3539,Uzma Gondal,Stitching,37000
+E-3540,Hira Afridi,Admin & HR,67500
+E-3541,Abdullah Siddiqui,Admin & HR,71500
+E-3542,Shahid Memon,Warehouse,38000
+E-3543,Anum Memon,Stitching,35000
+E-3544,Sajid Sheikh,Quality Assurance,50000
+E-3545,Razia Memon,Stitching,36500
+E-3546,Sajid Khattak,Stitching,38000
+E-3547,Sajid Chaudhry,Cutting,42500
+E-3548,Maryam Bibi,Stitching,35500
+E-3549,Nimra Ahmed,Stitching,35500
+E-3550,Ayesha Gondal,Stitching,37000
+E-3551,Mariam Ahmed,Stitching,36000
+E-3552,Farhan Shah,Cutting,41000
+E-3553,Noreen Awan,Stitching,36500
+E-3554,Yasir Mirza,Stitching,35500
+E-3555,Ayesha Butt,Stitching,37000
+E-3556,Kiran Parveen,Stitching,37500
+E-3557,Faisal Awan,Cutting,40000
+E-3558,Kashif Bhatti,Finishing,37500
+E-3559,Adnan Arain,Cutting,42000
+E-3560,Zeeshan Bhatti,Cutting,43500
+E-3561,Saba Bhatti,Stitching,34500
+E-3562,Adnan Soomro,Management,233000
+E-3563,Mahnoor Soomro,Stitching,36000
+E-3564,Abdul Rehman Iqbal,Finishing,38000
+E-3565,Khalid Gondal,Warehouse,37500
+E-3566,Kiran Shah,Finishing,37000
+E-3567,Abdullah Arain,Cutting,41000
+E-3568,Riaz Memon,Finishing,40500
+E-3569,Shahid Siddiqui,Stitching,36500
+E-3570,Razia Qureshi,Stitching,35000
+E-3571,Nazia Yousafzai,Stitching,34500
+E-3572,Arshad Baloch,Quality Assurance,51000
+E-3573,Usman Gondal,Quality Assurance,50000
+E-3574,Shazia Jatoi,Stitching,36500
+E-3575,Mehwish Iqbal,Stitching,35500
+E-3576,Sajid Sheikh,Quality Assurance,49000
+E-3577,Nimra Bibi,Stitching,37000
+E-3578,Sumaira Bibi,Admin & HR,67500
+E-3579,Rizwan Cheema,Stitching,36000
+E-3580,Rabia Baloch,Stitching,36000
+E-3581,Saleem Soomro,Cutting,41000
+E-3582,Sumaira Shah,Stitching,36000
+E-3583,Hassan Khattak,Warehouse,38000
+E-3584,Shabana Hussain,Stitching,37000
+E-3585,Mehwish Bhatti,Stitching,37500
+E-3586,Kamran Afridi,Cutting,41500
+E-3587,Tanveer Qureshi,Line Supervision,75500
+E-3588,Sajid Hussain,Finishing,37500
+E-3589,Farhan Hussain,Line Supervision,78500
+E-3590,Zahida Butt,Cutting,40000
+E-3591,Haroon Afridi,Cutting,44500
+E-3592,Asma Bhatti,Finishing,35000
+E-3593,Khalid Mirza,Warehouse,38000
+E-3594,Mehwish Bhatti,Finishing,37500
+E-3595,Kiran Parveen,Finishing,38000
+E-3596,Sana Sheikh,Stitching,37000
+E-3597,Laiba Sheikh,Stitching,38000
+E-3598,Waqas Soomro,Cutting,42500
+E-3599,Rukhsana Afridi,Quality Assurance,46000
+E-3600,Ayesha Baloch,Stitching,34500
+E-3601,Haroon Khattak,Management,287500
+E-3602,Muhammad Ali Cheema,Stitching,36500
+E-3603,Shaheen Bhatti,Cutting,43000
+E-3604,Khadija Raza,Stitching,37500
+E-3605,Shazia Bibi,Stitching,36000
+E-3606,Rashid Qureshi,Warehouse,38000
+E-3607,Mariam Arain,Stitching,36000
+E-3608,Saima Sheikh,Stitching,33500
+E-3609,Haroon Khan,Cutting,43500
+E-3610,Tariq Siddiqui,Stitching,36500
+E-3611,Rashid Cheema,Quality Assurance,51000
+E-3612,Bushra Rajput,Finishing,36000
+E-3613,Imran Niazi,Stitching,37000
+E-3614,Shoaib Iqbal,Cutting,42500
+E-3615,Mehwish Rajput,Stitching,36500
+E-3616,Ahmed Butt,Line Supervision,72000
+E-3617,Javeria Begum,Finishing,38000
+E-3618,Shoaib Shah,Management,260500
+E-3619,Waseem Malik,Stitching,36500
+E-3620,Iqra Soomro,Warehouse,37000
+E-3621,Ayesha Awan,Stitching,35500
+E-3622,Nasreen Kausar,Stitching,35000
+E-3623,Shagufta Rajput,Quality Assurance,45500
+E-3624,Nadeem Khan,Admin & HR,70500
+E-3625,Hamza Hussain,Stitching,37500
+E-3626,Waqas Sheikh,Warehouse,38000
+E-3627,Waqas Butt,Stitching,36500
+E-3628,Ahmed Niazi,Warehouse,37500
+E-3629,Samina Mirza,Stitching,37000
+E-3630,Sadia Bhatti,Stitching,35500
+E-3631,Nimra Chaudhry,Stitching,36000
+E-3632,Alishba Baloch,Admin & HR,69000
+E-3633,Khadija Cheema,Stitching,36000
+E-3634,Kashif Hussain,Cutting,42500
+E-3635,Abdullah Khattak,Admin & HR,76500
+E-3636,Alishba Bibi,Stitching,36500
+E-3637,Naveed Akhtar,Admin & HR,67500
+E-3638,Fouzia Arain,Quality Assurance,49000
+E-3639,Fouzia Parveen,Finishing,36500
+E-3640,Iqra Abbasi,Stitching,36000
+E-3641,Usman Ahmed,Quality Assurance,49500
+E-3642,Riaz Soomro,Warehouse,38500
+E-3643,Qasim Afridi,Line Supervision,70000
+E-3644,Zainab Begum,Stitching,36000
+E-3645,Waseem Rajput,Stitching,37500
+E-3646,Umar Butt,Stitching,36500
+E-3647,Zubair Awan,Stitching,38000
+E-3648,Mariam Bibi,Finishing,37500
+E-3649,Kiran Arain,Stitching,37000
+E-3650,Adnan Hussain,Line Supervision,72000
+E-3651,Zubair Rajput,Cutting,43000
+E-3652,Riaz Siddiqui,Quality Assurance,50500
+E-3653,Rashid Mirza,Line Supervision,75000
+E-3654,Usman Gondal,Cutting,42500
+E-3655,Shoaib Qureshi,Cutting,40000
+E-3656,Ahmed Soomro,Warehouse,38000
+E-3657,Qasim Hussain,Warehouse,38000
+E-3658,Bilal Jatoi,Cutting,43500
+E-3659,Waqas Baloch,Line Supervision,78000
