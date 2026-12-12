@@ -35,28 +35,11 @@ Held-out test on 492k names: **98.3%** accuracy. Women: precision 93.5%, recall 
 - **Relation markers.** `D/O`, `W/O` and `S/O` (daughter, wife or son of) settle the read directly, and the father's or husband's name after them is ignored.
 - **Given-name second look.** Surnames such as Jatoi, Memon or Soomro are shared by women and men and can drag a read toward "unsure". When the full name scores below 90% confidence, Pehchaan re-reads the given name alone (skipping prefixes such as Muhammad, Syed or Mst.). On 2,850 synthetic first-name + surname pairs this cut the unsure rate from 10.1% to 4.1%, with no wrong reads among the names it decided.
 
-## Run it locally
 
-```bash
-npm install
-npm run dev        # http://localhost:5173
-npm test           # model, audit and translation checks
-npm run build      # production build in dist/
-```
+## Netlify link
 
-## Deploy to Netlify
+https://pehchaan-fariha.netlify.app/
 
-`netlify.toml` is already configured (build `npm run build`, publish `dist`, security headers). Either:
-
-- **Git:** push this folder to GitHub, then in Netlify choose *Add new project → Import an existing project*, pick the repo and deploy, or
-- **Drag and drop:** run `npm run build` and drop the `dist/` folder onto <https://app.netlify.com/drop>.
-
-## Limits, stated plainly
-
-- It estimates gender from spelling, for **counting groups**. It must never be used to decide anything about an individual.
-- The labels are binary because CNICs are. People who are neither, or whose ID doesn't match them, are not seen by this model.
-- It reads names written in English letters. Urdu-script names are not supported yet.
-- Trained on taxpayers, who skew urban and male; names from under-represented regions may read less reliably.
 
 ## Project structure
 
@@ -72,4 +55,4 @@ scripts/                sample generator and tests
 
 ## Credits
 
-Built by Fariha. The classifier weights and training pipeline come from the `name-gender-classifier` project (MIT licence, see `LICENSE`).
+Built by Fariha. (MIT licence, see `LICENSE`).
