@@ -1,7 +1,5 @@
 # Pehchaan (پہچان): every name carries a presence
 
-**Live:** _add the Netlify link here_ · **Straight to a finished report:** `/?sample=loans` · **A name already read:** `/?name=Ayesha%20Khan` · **In Urdu:** `/?lang=ur`
-
 Pehchaan counts the women and men on a list that only recorded names. Drop in a CSV of borrowers, employees, students or beneficiaries, and it reports both shares overall, by any group (branch, department, district), and compares any money column (loan size, wage, stipend). Names it isn't sure about go to a review queue for a person to settle. Everything runs in the browser, so no names are ever uploaded.
 
 _Pehchaan_ (say peh-chaan) is the Urdu word for recognising someone. The whole site reads in English or Urdu.
